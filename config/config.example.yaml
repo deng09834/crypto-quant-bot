@@ -1,0 +1,36 @@
+# 交易所配置
+exchanges:
+  binance:
+    api_key: ""
+    api_secret: ""
+    enable: true
+    
+  okx:
+    api_key: ""
+    api_secret: ""
+    passphrase: ""
+    enable: false
+
+# 交易对配置
+symbols:
+  - BTC/USDT
+  - ETH/USDT
+  - SOL/USDT
+
+# 策略配置
+strategies:
+  mean_reversion:
+    enabled: true
+    lookback_period: 20
+    std_dev_threshold: 2.0
+    
+  trend_following:
+    enabled: true
+    fast_period: 12
+    slow_period: 26
+
+# 风控配置
+risk:
+  max_drawdown: 0.05  # 最大回撤 5%
+  position_limit: 0.1  # 单币种仓位上限 10%
+  daily_loss_limit: 0.03  # 单日亏损上限 3%
